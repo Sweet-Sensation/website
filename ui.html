@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Sweet Sensation | Online Cake Making Academy</title>
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Crimson+Pro:ital,wght@0,400;0,600;0,700;1,400&amp;family=Public+Sans:wght@300;400;500;600&amp;display=swap"
+        rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons+Round" rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "terracotta": "#c05a41",
+                        "terracotta-dark": "#a24b37",
+                        "cream": "#fdfaf1",
+                        "sage": "#7c8c7c",
+                        "wheat": "#e8d8c3",
+                        "bark": "#4a3b34",
+                    },
+                    fontFamily: {
+                        "serif": ["Crimson Pro", "serif"],
+                        "sans": ["Public Sans", "sans-serif"]
+                    }
+                },
+            },
+        }
+    </script>
+    <style type="text/tailwindcss">
+        :root {
+            --primary: #c05a41;
+            --cream-bg: #fdfaf1;
+            --sage-accent: #7c8c7c;
+        }
+        body {
+            @apply bg-cream text-bark font-sans;
+        }
+        h1, h2, h3, h4 {
+            @apply font-serif;
+        }
+        .magazine-shadow {
+            box-shadow: 20px 20px 60px #e3e0d9, -20px -20px 60px #ffffff;
+        }
+        .recipe-card {
+            @apply border-b border-wheat last:border-0 md:border-b-0 md:border-r last:border-r-0 border-dashed;
+        }
+        .hero-overlay {
+            background: linear-gradient(to right, rgba(74, 59, 52, 0.8) 0%, rgba(74, 59, 52, 0.4) 50%, rgba(74, 59, 52, 0) 100%);
+        }
+    </style>
+</head>
+
+<body class="selection:bg-terracotta selection:text-white">
+    <nav class="fixed w-full z-50 bg-cream/90 backdrop-blur-md border-b border-wheat">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="flex justify-between items-center h-20">
+                <div class="flex items-center gap-2 cursor-pointer">
+                    <span class="material-icons-round text-terracotta text-3xl">cookie</span>
+                    <span class="font-serif font-bold text-2xl text-bark tracking-tight">Sweet<span
+                            class="text-terracotta italic">Sensation</span></span>
+                </div>
+                <div class="hidden md:flex items-center space-x-10 text-sm uppercase tracking-widest font-semibold">
+                    <a class="text-bark hover:text-terracotta transition-colors" href="#">Home</a>
+                    <a class="text-bark hover:text-terracotta transition-colors" href="#courses">Courses</a>
+                    <a class="text-bark hover:text-terracotta transition-colors" href="#about">About</a>
+                    <a class="text-bark hover:text-terracotta transition-colors" href="#testimonials">Testimonials</a>
+                </div>
+                <div class="hidden md:flex items-center space-x-6">
+                    <a class="text-bark font-medium hover:text-terracotta transition-colors" href="#">Login</a>
+                    <a class="bg-terracotta hover:bg-terracotta-dark text-white px-7 py-3 rounded-sm font-serif text-lg transition-all"
+                        href="#">
+                        Join for Free
+                    </a>
+                </div>
+                <div class="md:hidden flex items-center">
+                    <button class="text-bark">
+                        <span class="material-icons-round text-3xl">menu_book</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+    <header class="relative h-screen min-h-[700px] flex items-center overflow-hidden">
+        <div class="absolute inset-0 z-0">
+            <img alt="Baking process" class="w-full h-full object-cover"
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuAgSi8H-lPzDMT5IO5W0rj2JFabJ9zlue06_x680tWsxRLtHCud6IXZjiB7FOhXAdAXQfxf8kJtIqkNpuWtxImR143rKQmkHn-eoyoKDBPuY41zsv9YY7PUO5muZ4CVPA9cf7hQuH3QYFiJgVB1yCZ1MoKYRJ9fpN5Qwh3feqg0PIVFtuEFwSWNkAJ5GeTomR0pvV8AbJGTipuvuNhDzd3Fya0ctgV-tHX6Ug9_7-Hey3NeZ3hZ33Amz6oRMeuqBUqh-sXi68ek75-_" />
+            <div class="absolute inset-0 hero-overlay"></div>
+        </div>
+        <div class="max-w-7xl mx-auto px-6 relative z-10 w-full">
+            <div class="max-w-2xl text-white">
+                <div class="inline-flex items-center gap-3 mb-6">
+                    <div class="h-[1px] w-12 bg-wheat"></div>
+                    <span class="text-sm uppercase tracking-[0.2em] font-medium text-wheat">India's #1 Eggless Baking
+                        Academy</span>
+                </div>
+                <h1 class="text-6xl md:text-8xl font-bold leading-[1.1] mb-8">
+                    Turn Your Passion for <span class="italic text-wheat">Baking</span> into a Profession.
+                </h1>
+                <p class="text-xl text-wheat/90 font-light max-w-lg mb-10 leading-relaxed">
+                    Master the art of eggless baking with our step-by-step online courses. Learn from industry experts
+                    and start your own profitable home bakery business.
+                </p>
+                <div class="flex flex-wrap gap-6 items-center">
+                    <a class="bg-terracotta hover:bg-terracotta-dark text-white px-10 py-5 rounded-sm font-serif text-xl transition-all shadow-2xl"
+                        href="#courses">
+                        Explore Courses
+                    </a>
+                    <a class="flex items-center gap-3 text-white hover:text-wheat transition-colors group" href="#demo">
+                        <span class="material-icons-round text-4xl">play_circle_filled</span>
+                        <span class="font-serif text-xl border-b border-white/30 group-hover:border-wheat/60">Watch
+                            Demo</span>
+                    </a>
+                </div>
+                <div class="mt-16 flex items-center gap-6">
+                    <div class="flex -space-x-3">
+                        <img alt="Student" class="w-12 h-12 rounded-full border-2 border-white object-cover"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuANXMzeIspBqo8AypmzhyJuTUDUC6Baf6R8UbdPS0iolBmvVg8mbySTBk0aMnqeDr1ko7RtjcO12vUICKr7Bp217Vi_daZGhPHq8-rFj3mjQAPOTZZgDkl_cFHJYKIuU_IqAMzDPeoKB-Xv5C0ixczt5A6VpRiP_kx_cYcCb32qAOFsmP2g2dZuqcnw25x_wQeh7QOC6smr3zNqeWGVzm0CQQVmAv41z9F-qv9FwbNC6pxW_4JAlMea3MRj9iWkQePpKHOEEhhwjTre" />
+                        <img alt="Student" class="w-12 h-12 rounded-full border-2 border-white object-cover"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuDydbRlifBLJbWhiltfxhnBepUNv3kMDkZ3hpMkWx-osLZY3bHw4tnnouaXobB_O2V2lSLmea0jUnDiGqcXxiBhopD-O7nvaTWAWPrJcJ28pdQh7vEHKTvuWeGox3EqgbUfrUih4S01piZ4bzw0I76zzXuEVuO2SOXlDvEO8HqXw4pePAEGA3f4RW3o7IrWiPBtl4eidFHsv7SZCmwMdIXkrSXLna33fjGODZmhqSRaz0JAtWiWD-kuVMGG3CzBG1lpP-mqJZpinjHx" />
+                        <img alt="Student" class="w-12 h-12 rounded-full border-2 border-white object-cover"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuCok9fs4QRBWEg9zHOLCNY-bbgUrNj5GnoOM9nKn1hf5pZwUduW6TeXAaExJi6uPg6SQpHBUevE0WBw_XaqWfi6yOUE9q84hIbxbBGxKXlC7-SFHvNHKhiJ1pQzvMnY-UINhNReC5DnRdadnmbiV_M3skBcNlx2op8SVOYFtAEU91rYOVfflm6S60M5mB2Qn8Swg1w631wxOb3oU4YTc721l1CpiHvyF4SEVKQ2Er-Os7NLj55-wMfReKbhHlOWrv2BmfnllL8EPuUl" />
+                    </div>
+                    <div class="h-10 w-[1px] bg-white/20"></div>
+                    <div>
+                        <div class="flex text-wheat mb-0.5">
+                            <span class="material-icons-round text-sm">star</span>
+                            <span class="material-icons-round text-sm">star</span>
+                            <span class="material-icons-round text-sm">star</span>
+                            <span class="material-icons-round text-sm">star</span>
+                            <span class="material-icons-round text-sm">star</span>
+                        </div>
+                        <p class="text-xs uppercase tracking-widest text-wheat/80 font-bold">10,000+ Happy Students</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="absolute right-0 top-1/2 -translate-y-1/2 hidden lg:block rotate-90 origin-right pr-12">
+            <span class="text-white/20 text-9xl font-serif font-black select-none pointer-events-none">EST. 2023</span>
+        </div>
+    </header>
+    <section class="py-24 bg-wheat/30 border-y border-wheat">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid md:grid-cols-3 divide-y md:divide-y-0 md:divide-x divide-wheat/60 divide-dashed">
+                <div class="py-10 md:py-0 md:px-12 first:pl-0 last:pr-0">
+                    <span class="text-terracotta font-serif italic text-2xl mb-4 block">01.</span>
+                    <h3 class="text-2xl font-bold mb-4 text-bark">Learn at Your Pace</h3>
+                    <p class="text-bark/70 leading-relaxed font-light">Lifetime access to HD video lessons. Watch,
+                        pause, and practice whenever you want from the comfort of your kitchen.</p>
+                    <div class="mt-6 flex items-center gap-2 text-sage">
+                        <span class="material-symbols-outlined text-xl">schedule</span>
+                        <span class="text-xs uppercase tracking-widest font-bold">Always Accessible</span>
+                    </div>
+                </div>
+                <div class="py-10 md:py-0 md:px-12">
+                    <span class="text-terracotta font-serif italic text-2xl mb-4 block">02.</span>
+                    <h3 class="text-2xl font-bold mb-4 text-bark">Professional Certification</h3>
+                    <p class="text-bark/70 leading-relaxed font-light">Earn a recognized certificate upon completion.
+                        Perfect for building trust with your future customers.</p>
+                    <div class="mt-6 flex items-center gap-2 text-sage">
+                        <span class="material-symbols-outlined text-xl">workspace_premium</span>
+                        <span class="text-xs uppercase tracking-widest font-bold">Certified Skill</span>
+                    </div>
+                </div>
+                <div class="py-10 md:py-0 md:px-12">
+                    <span class="text-terracotta font-serif italic text-2xl mb-4 block">03.</span>
+                    <h3 class="text-2xl font-bold mb-4 text-bark">Indian Ingredients</h3>
+                    <p class="text-bark/70 leading-relaxed font-light">Recipes tailored for the Indian climate using
+                        locally available ingredients and brands.</p>
+                    <div class="mt-6 flex items-center gap-2 text-sage">
+                        <span class="material-symbols-outlined text-xl">local_dining</span>
+                        <span class="text-xs uppercase tracking-widest font-bold">Local Sourcing</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="py-32 bg-cream" id="courses">
+        <div class="max-w-7xl mx-auto px-6">
+            <div
+                class="flex flex-col md:flex-row justify-between items-baseline mb-20 gap-6 border-b border-bark/10 pb-8">
+                <div>
+                    <h2 class="text-5xl font-bold text-bark mb-4">Featured Courses</h2>
+                    <p class="text-bark/60 text-lg italic serif">Start your baking journey with our most popular
+                        classes.</p>
+                </div>
+                <a class="group flex items-center gap-3 text-terracotta font-bold uppercase tracking-widest text-sm"
+                    href="#">
+                    View All Courses
+                    <span
+                        class="material-symbols-outlined group-hover:translate-x-2 transition-transform">arrow_right_alt</span>
+                </a>
+            </div>
+            <div class="space-y-12">
+                <div
+                    class="group grid md:grid-cols-5 bg-white border border-wheat overflow-hidden hover:border-terracotta/30 transition-colors">
+                    <div class="md:col-span-2 relative h-80 md:h-auto overflow-hidden">
+                        <img alt="Cake Course"
+                            class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuADxxYN4no9LyRhtnyYHCMT1kukXuY_D5WYHtE3OMpS2Kn9Xiw4aW8IapiuV4wE_22yU2k2KtRzgsxULwD2FHcayviFqZs4t63ERBJgl2Ovlwy4o7nKKp21Eq5pRq6qvSsKQkQk0L-1D5vMQ6R92z6JejDLXdkoB5fwZRDSXxHZJ1J0pR3js6PRmEwSrNR-YmuIHYGwdbJiOPFRThfPbpiRdi0jaJ60htBZuApEMcjHu_HizgjnLu8F4tzLcX_6xn240DcmgR4Qr8N1" />
+                        <div
+                            class="absolute top-6 left-6 bg-terracotta text-white px-4 py-1 text-xs uppercase tracking-widest font-bold">
+                            Bestseller</div>
+                    </div>
+                    <div class="md:col-span-3 p-10 flex flex-col justify-center">
+                        <div class="flex items-center gap-2 mb-4 text-sage">
+                            <div class="flex">
+                                <span class="material-icons-round text-sm">star</span>
+                                <span class="material-icons-round text-sm">star</span>
+                                <span class="material-icons-round text-sm">star</span>
+                                <span class="material-icons-round text-sm">star</span>
+                                <span class="material-icons-round text-sm">star</span>
+                            </div>
+                            <span class="text-xs font-bold uppercase tracking-wider text-bark/40">(450 reviews)</span>
+                        </div>
+                        <h3 class="text-3xl font-bold text-bark mb-4">Ultimate Eggless Fondant Cakes</h3>
+                        <p class="text-bark/60 mb-8 leading-relaxed max-w-xl">Master sharp edges, draping, and making
+                            figures without eggs. Our signature approach to elegant cake design.</p>
+                        <div class="flex items-center justify-between mt-auto pt-8 border-t border-wheat border-dashed">
+                            <div class="flex items-baseline gap-3">
+                                <span class="text-4xl font-serif font-bold text-terracotta">₹2,999</span>
+                                <span class="text-bark/30 line-through text-lg">₹5,999</span>
+                            </div>
+                            <button
+                                class="bg-bark text-white px-8 py-3 hover:bg-terracotta transition-colors flex items-center gap-2 font-serif text-lg">
+                                <span class="material-symbols-outlined text-xl">shopping_basket</span>
+                                Enroll Now
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <div
+                    class="group grid md:grid-cols-5 bg-white border border-wheat overflow-hidden hover:border-terracotta/30 transition-colors">
+                    <div class="md:col-span-2 relative h-80 md:h-auto overflow-hidden">
+                        <img alt="Cupcake Course"
+                            class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuDNz-wXApO4K-pxT7HBli37-inPQjSwDQx2yhCsJRtszHsmkfyrgov9CdxPss8MVchhmfVegMyQk_ASy7P4Z5BxZkMZM0JVD12Kki8s_EMJAMQZJuB-WS5kWAVnixpv_Y97fZuPZDMkysRybO_XbRSh_L5yqrdh22EsUb0WMaE34ug9hKkkFirAIk3lvZJCg7h35ZBaalQDc7jB7DJ8C0ERjA21LddXmI8fnkbocOXEYktnsXMILh9XGk6TR1Whwp6-_RgKuN-IubdT" />
+                        <div
+                            class="absolute top-6 left-6 bg-sage text-white px-4 py-1 text-xs uppercase tracking-widest font-bold">
+                            Beginner Friendly</div>
+                    </div>
+                    <div class="md:col-span-3 p-10 flex flex-col justify-center">
+                        <div class="flex items-center gap-2 mb-4 text-sage">
+                            <div class="flex">
+                                <span class="material-icons-round text-sm">star</span>
+                                <span class="material-icons-round text-sm">star</span>
+                                <span class="material-icons-round text-sm">star</span>
+                                <span class="material-icons-round text-sm">star</span>
+                                <span class="material-icons-round text-sm">star_half</span>
+                            </div>
+                            <span class="text-xs font-bold uppercase tracking-wider text-bark/40">(210 reviews)</span>
+                        </div>
+                        <h3 class="text-3xl font-bold text-bark mb-4">Whipped Cream Mastery</h3>
+                        <p class="text-bark/60 mb-8 leading-relaxed max-w-xl">Learn the secrets to stable whipped cream
+                            even in hot Indian summers. From basics to advanced piping techniques.</p>
+                        <div class="flex items-center justify-between mt-auto pt-8 border-t border-wheat border-dashed">
+                            <div class="flex items-baseline gap-3">
+                                <span class="text-4xl font-serif font-bold text-terracotta">₹1,499</span>
+                                <span class="text-bark/30 line-through text-lg">₹2,499</span>
+                            </div>
+                            <button
+                                class="bg-bark text-white px-8 py-3 hover:bg-terracotta transition-colors flex items-center gap-2 font-serif text-lg">
+                                <span class="material-symbols-outlined text-xl">shopping_basket</span>
+                                Enroll Now
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <div
+                    class="group grid md:grid-cols-5 bg-white border border-wheat overflow-hidden hover:border-terracotta/30 transition-colors">
+                    <div class="md:col-span-2 relative h-80 md:h-auto overflow-hidden">
+                        <img alt="Business Course"
+                            class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuCTy1SlPU20oXSdg3uzhY2b3MQBL1gBj1GzMLTlmakaHSgYjqAqwCHmdTxo0syxBdV7XF5Lignaa8I3JfP7cprV4AXukrQbimatka_qhiAnPb-1NwNcxFdjuG7DW8-LaNRc0-Iuti3bBgIQeI6XRh_g77Xv4XN6-R90LSiu_IHc025X_pfMMOASGZ7FfBFRToml-LU_vsiyfDy8DsytlCa2nijfoGt6O61fgQOJfSiGsO-xF8aDjDi7NX7y_otW6C5u_8TvDMq46yM6" />
+                        <div
+                            class="absolute top-6 left-6 bg-bark text-white px-4 py-1 text-xs uppercase tracking-widest font-bold">
+                            Business</div>
+                    </div>
+                    <div class="md:col-span-3 p-10 flex flex-col justify-center">
+                        <div class="flex items-center gap-2 mb-4 text-sage">
+                            <div class="flex">
+                                <span class="material-icons-round text-sm">star</span>
+                                <span class="material-icons-round text-sm">star</span>
+                                <span class="material-icons-round text-sm">star</span>
+                                <span class="material-icons-round text-sm)star">star</span>
+                                <span class="material-icons-round text-sm">star</span>
+                            </div>
+                            <span class="text-xs font-bold uppercase tracking-wider text-bark/40">(125 reviews)</span>
+                        </div>
+                        <h3 class="text-3xl font-bold text-bark mb-4">Home Bakery Business Blueprint</h3>
+                        <p class="text-bark/60 mb-8 leading-relaxed max-w-xl">Pricing, packaging, FSSAI registration,
+                            and social media marketing guide for the aspiring professional baker.</p>
+                        <div class="flex items-center justify-between mt-auto pt-8 border-t border-wheat border-dashed">
+                            <div class="flex items-baseline gap-3">
+                                <span class="text-4xl font-serif font-bold text-terracotta">₹3,999</span>
+                                <span class="text-bark/30 line-through text-lg">₹6,999</span>
+                            </div>
+                            <button
+                                class="bg-bark text-white px-8 py-3 hover:bg-terracotta transition-colors flex items-center gap-2 font-serif text-lg">
+                                <span class="material-symbols-outlined text-xl">shopping_basket</span>
+                                Enroll Now
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="py-32 bg-sage/10 relative overflow-hidden">
+        <div class="absolute top-0 left-0 w-full h-24 bg-cream"
+            style="clip-path: polygon(0 0, 100% 0, 100% 100%, 0 0);"></div>
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid lg:grid-cols-2 gap-20 items-center">
+                <div class="relative">
+                    <div class="aspect-[4/5] overflow-hidden rounded-sm border-[16px] border-white shadow-2xl">
+                        <img alt="Baker Story" class="w-full h-full object-cover"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuBik_GlGfNd8G_yBI9igigUV1e-yClyYSewx_M3-f3Z7m2KDwwYQikxgWepPkFeaUbq0g3kb-sXV9snREJOps1kaVIHIXCkBGeeIUv5z7J1HeyraYxjflxqrhridmhwXYczfHqdEVaMJhiZYWphyBQgOlgLWSir1J-ho_fTaOZGEx65PdRioZ1ngOTBdckfqkQOZ8B0qLUe2moOZpG9wjz0pd1-DAToTznBcSzbKqq14WOcBgA1nWlNZljlU7pxihUfJm1CVhQvIgDL" />
+                    </div>
+                    <div
+                        class="absolute -bottom-10 -right-10 bg-terracotta text-white p-10 max-w-xs shadow-xl rounded-sm">
+                        <div class="mb-4 opacity-50"><span
+                                class="material-symbols-outlined text-4xl">format_quote</span></div>
+                        <p class="font-serif text-xl italic mb-4">"I quit my IT job and now run a bakery from home!"</p>
+                        <div class="h-px w-10 bg-white/30 mb-2"></div>
+                        <p class="text-xs uppercase tracking-widest font-bold">Success Story</p>
+                    </div>
+                </div>
+                <div class="space-y-10">
+                    <div>
+                        <span
+                            class="text-terracotta font-bold uppercase tracking-[0.3em] text-xs mb-4 block">Transformation</span>
+                        <h2 class="text-5xl md:text-6xl font-bold text-bark leading-tight mb-8">More Than Just Recipes.
+                            Build a Business.</h2>
+                        <p class="text-lg text-bark/70 leading-relaxed font-light">
+                            Sweet Sensation doesn't just teach you how to bake; we teach you how to sell. Our "Home
+                            Baker to Pro" curriculum covers everything from sourcing cost-effective ingredients to
+                            Instagram photography.
+                        </p>
+                    </div>
+                    <div class="space-y-6">
+                        <div class="flex items-start gap-4 p-4 border-l-2 border-terracotta bg-white/50">
+                            <span class="material-symbols-outlined text-terracotta">calculate</span>
+                            <div>
+                                <h4 class="font-bold text-bark">Complete Pricing Calculators</h4>
+                                <p class="text-sm text-bark/60">Take the guesswork out of your profits.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-4 p-4 border-l-2 border-terracotta bg-white/50">
+                            <span class="material-symbols-outlined text-terracotta">gavel</span>
+                            <div>
+                                <h4 class="font-bold text-bark">FSSAI Registration Guide</h4>
+                                <p class="text-sm text-bark/60">Step-by-step legal guidance for home bakers.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-4 p-4 border-l-2 border-terracotta bg-white/50">
+                            <span class="material-symbols-outlined text-terracotta">contact_phone</span>
+                            <div>
+                                <h4 class="font-bold text-bark">Packaging Vendor Contacts</h4>
+                                <p class="text-sm text-bark/60">Direct links to verified local suppliers.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <button
+                        class="w-full md:w-auto bg-bark text-white px-12 py-5 font-serif text-xl hover:bg-terracotta transition-all shadow-xl">
+                        Start My Business Journey
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="py-32 bg-cream" id="testimonials">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-24">
+                <h2 class="text-5xl font-bold text-bark">Sweet Words from Students</h2>
+                <div class="w-24 h-1 bg-terracotta mx-auto mt-6"></div>
+            </div>
+            <div class="grid md:grid-cols-3 gap-12">
+                <div class="bg-white p-12 shadow-sm border border-wheat relative">
+                    <div
+                        class="absolute -top-6 left-12 bg-cream border border-wheat px-4 py-2 text-terracotta italic font-serif">
+                        Mumbai</div>
+                    <div class="text-sage mb-6">
+                        <span class="material-icons-round">star</span>
+                        <span class="material-icons-round">star</span>
+                        <span class="material-icons-round">star</span>
+                        <span class="material-icons-round">star</span>
+                        <span class="material-icons-round">star</span>
+                    </div>
+                    <p class="text-bark/80 italic font-serif text-xl leading-relaxed mb-8">"The eggless fondant course
+                        was a game changer. My clients can't believe it's eggless! The video quality is amazing."</p>
+                    <div class="flex items-center gap-4">
+                        <img alt="Student" class="w-14 h-14 rounded-full object-cover border-2 border-wheat"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuAIMCRo1LKjstPjVwISKccis4RZN1nkRFcqs-x80Nf_fj-ZH1xTxXVhXl737ViWV0b_kjIM7dg204r8wrNfpTcwKJb04Rag4fM5cKC7TitUv0wZy2ELhMayxlQLgJzHmuQA2mlQ-TvDC8_8QvPQjZ_VM9IKRn5esebmBaYWMWP4t2o728ASQZ5isvfBUwLW0yG2IS8CmXBgcpGcmK4LHlPCc-w_4lXWDKx8aMRNGqAUGfaGtpng2DQhjknBcsokxBjvQEkq--wc57lW" />
+                        <div>
+                            <h4 class="font-bold text-bark uppercase tracking-widest text-sm">Priya S.</h4>
+                            <p class="text-xs text-bark/40 font-bold">Graduated April '23</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-bark text-white p-12 shadow-2xl relative -translate-y-4">
+                    <div class="absolute -top-6 left-12 bg-terracotta px-4 py-2 italic font-serif">Bangalore</div>
+                    <div class="text-wheat mb-6">
+                        <span class="material-icons-round">star</span>
+                        <span class="material-icons-round">star</span>
+                        <span class="material-icons-round">star</span>
+                        <span class="material-icons-round">star</span>
+                        <span class="material-icons-round">star</span>
+                    </div>
+                    <p class="text-wheat/90 italic font-serif text-xl leading-relaxed mb-8">"I was struggling with
+                        pricing my cakes. The business blueprint course helped me double my profits in just 3 months."
+                    </p>
+                    <div class="flex items-center gap-4">
+                        <img alt="Student" class="w-14 h-14 rounded-full object-cover border-2 border-white/20"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuB3AJhnEjzgUMYXCOgL6dFlkfJVfPD66o0n1BNY_S88o2n2MBa5KVkExUPf05OGybeR00YXY8nWIK2lhc8ea9MFhS8rf_aBJOZOW8bsTL8X__pkHnWDWMCdRT8gtI2qp9iKm9owsdKXanz-i40dRSMOkH3p4cV2bqz8JXZR1FOG4pQerv8PfZ0gnUmR12MJvBcGeXUhKIVhi8oIOw-54JcXEUE9jUv2FOWByoF61qLjboQnJHR-qdhDC5kWo5AkWzrzSXoa6OursiHz" />
+                        <div>
+                            <h4 class="font-bold uppercase tracking-widest text-sm">Rahul K.</h4>
+                            <p class="text-xs text-white/40 font-bold">Graduated Jan '23</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-white p-12 shadow-sm border border-wheat relative">
+                    <div
+                        class="absolute -top-6 left-12 bg-cream border border-wheat px-4 py-2 text-terracotta italic font-serif">
+                        Delhi</div>
+                    <div class="text-sage mb-6">
+                        <span class="material-icons-round">star</span>
+                        <span class="material-icons-round">star</span>
+                        <span class="material-icons-round">star</span>
+                        <span class="material-icons-round">star</span>
+                        <span class="material-icons-round">star</span>
+                    </div>
+                    <p class="text-bark/80 italic font-serif text-xl leading-relaxed mb-8">"Best investment for my
+                        hobby. The recipes are foolproof and work perfectly in my OTG. Highly recommended!"</p>
+                    <div class="flex items-center gap-4">
+                        <img alt="Student" class="w-14 h-14 rounded-full object-cover border-2 border-wheat"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuBtBv_GLu8U1TuRXo_6mCKsyPi_Y7uTGhq0X7OnOUbbHzcfBjG6Lz-5f1y6cPNv7ioqvkaTnul2j3HDSsPFWJoECzEiv_i9iwnd072WfRfaGo6k0Zt4opSMX35MojqBugie6ZVjcVRduGjSNbI-WVFtkWcP62wIBoDd5Ye-3p8K_6tIen2m33lf7fsTQDD-0a7_bST6cUKO5-9wRAl8s0sGJT_3zE95kpCvgdgjQ2MqZnDRrZL6qVzhxkjvokNGjhQz2wCbWz0McihQ" />
+                        <div>
+                            <h4 class="font-bold text-bark uppercase tracking-widest text-sm">Sneha M.</h4>
+                            <p class="text-xs text-bark/40 font-bold">Graduated March '23</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <footer class="bg-bark text-wheat pt-24 pb-12">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-16 mb-20">
+                <div class="space-y-8">
+                    <div class="flex items-center gap-3">
+                        <span class="material-icons-round text-terracotta text-4xl">cookie</span>
+                        <span class="font-serif font-bold text-2xl text-white">Sweet<span
+                                class="text-terracotta italic">Sensation</span></span>
+                    </div>
+                    <p class="text-wheat/60 text-sm leading-relaxed font-light">
+                        Empowering home bakers across India with professional skills and business knowledge. 100%
+                        Eggless baking excellence since 2023.
+                    </p>
+                    <div class="flex space-x-6">
+                        <a class="text-wheat/40 hover:text-white transition-colors" href="#"><span
+                                class="font-serif italic">Facebook</span></a>
+                        <a class="text-wheat/40 hover:text-white transition-colors" href="#"><span
+                                class="font-serif italic">Instagram</span></a>
+                        <a class="text-wheat/40 hover:text-white transition-colors" href="#"><span
+                                class="font-serif italic">Youtube</span></a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="text-white font-serif text-xl mb-8">Quick Links</h4>
+                    <ul class="space-y-4 text-sm text-wheat/60 uppercase tracking-widest font-medium">
+                        <li><a class="hover:text-terracotta transition-colors" href="#">All Courses</a></li>
+                        <li><a class="hover:text-terracotta transition-colors" href="#">About Us</a></li>
+                        <li><a class="hover:text-terracotta transition-colors" href="#">Success Stories</a></li>
+                        <li><a class="hover:text-terracotta transition-colors" href="#">Free Workshops</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-white font-serif text-xl mb-8">Contact</h4>
+                    <ul class="space-y-6 text-sm text-wheat/60">
+                        <li class="flex items-center gap-4">
+                            <span class="material-symbols-outlined text-terracotta">mail</span>
+                            hello@sweetsensation.in
+                        </li>
+                        <li class="flex items-center gap-4">
+                            <span class="material-symbols-outlined text-terracotta">call</span>
+                            +91 98765 43210
+                        </li>
+                        <li class="flex items-center gap-4">
+                            <span class="material-symbols-outlined text-terracotta">location_on</span>
+                            Mumbai, Maharashtra
+                        </li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-white font-serif text-xl mb-8">Stay Sweet</h4>
+                    <p class="text-xs text-wheat/40 mb-6 uppercase tracking-widest font-bold">Get free recipes and tips.
+                    </p>
+                    <form class="flex flex-col gap-4">
+                        <input
+                            class="bg-white/5 border border-white/10 text-white rounded-sm px-4 py-4 text-sm focus:outline-none focus:border-terracotta/50"
+                            placeholder="Your email address" type="email" />
+                        <button
+                            class="bg-terracotta hover:bg-terracotta-dark text-white rounded-sm py-4 text-sm font-bold uppercase tracking-[0.2em] transition-colors">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+            <div class="pt-12 border-t border-white/5 flex flex-col md:flex-row justify-between items-center gap-8">
+                <p class="text-xs text-wheat/30 font-bold uppercase tracking-widest">© 2023 Sweet Sensation Academy.
+                    Handmade with heart.</p>
+                <div class="flex items-center gap-6">
+                    <span class="text-[10px] text-wheat/40 uppercase tracking-[0.3em] font-black">Secure Payments</span>
+                    <div class="flex gap-4">
+                        <div
+                            class="h-6 w-10 bg-white/10 rounded-sm flex items-center justify-center text-[10px] font-bold">
+                            UPI</div>
+                        <div
+                            class="h-6 w-12 bg-white/10 rounded-sm flex items-center justify-center text-[10px] font-bold">
+                            RAZOR</div>
+                        <div
+                            class="h-6 w-10 bg-white/10 rounded-sm flex items-center justify-center text-[10px] font-bold">
+                            GPAY</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+</body>
+
+</html>
